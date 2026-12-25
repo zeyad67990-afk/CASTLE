@@ -13,8 +13,9 @@ const SITE_CONFIG = {
   mapEmbedUrl: '',      // Google Maps → Share → Embed a map → the src="..." value
   directionsUrl: 'https://maps.app.goo.gl/rj2QeBBmXfjsoVit5', // Google Maps → Share → link
   mapsProfileUrl: 'https://maps.app.goo.gl/rj2QeBBmXfjsoVit5',
-  social: [             // e.g. { name: 'Instagram', url: 'https://...' }
-    { name: 'Facebook', url: 'https://www.facebook.com/Castle4decoration1' },
+  social: [             // e.g. { name: 'TikTok', url: 'https://...' }
+    { name: 'Facebook', url: 'https://www.facebook.com/1768818299873383/' },
+    { name: 'Instagram', url: 'https://www.instagram.com/castle_company' },
   ],
 };
 
@@ -26,6 +27,7 @@ const Contact = (() => {
     phone: svg('<path d="M6.6 3h3l1.5 4.5-2 1.3a11 11 0 0 0 6.1 6.1l1.3-2L21 14.400v3a3 3 0 0 1-3.300 3C9.8 19.8 4.2 14.2 3.600 6.300A3 3 0 0 1 6.600 3z"/>'),
     whatsapp: document.querySelector('.fab svg').outerHTML,
     facebook: svg('<path class="fill" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.900V12h2.540V9.800c0-2.510 1.490-3.890 3.780-3.890 1.090 0 2.240.2 2.240.2v2.460h-1.260c-1.240 0-1.630.77-1.630 1.560V12h2.770l-.44 2.890h-2.330v6.990A10 10 0 0 0 22 12z"/>'),
+    instagram: svg('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="fill" cx="17.3" cy="6.7" r="1.1"/>'),
     location: svg('<path d="M12 21.500s7-6.100 7-11.700a7 7 0 1 0-14 0c0 5.600 7 11.700 7 11.700z"/><circle cx="12" cy="9.800" r="2.500"/>'),
     email: svg('<path d="M3 6h18v12H3zM3 7l9 6 9-6"/>'),
   };

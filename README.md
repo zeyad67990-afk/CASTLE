@@ -7,7 +7,7 @@ A bilingual (Arabic RTL / English LTR) single-page website with light and dark t
 | What | Where | Status |
 |---|---|---|
 | WhatsApp number | `WHATSAPP_NUMBER` at the top of `js/contact.js` | set: 201011106272 |
-| Phone, Facebook, directions, Google Maps link | `SITE_CONFIG` in `js/contact.js` | set |
+| Phone, Facebook, Instagram, directions, Google Maps link | `SITE_CONFIG` in `js/contact.js` | set |
 | Email, written address | `SITE_CONFIG` | empty, so hidden |
 | Embedded map | `mapEmbedUrl` in `SITE_CONFIG` | empty: only the directions button shows |
 | Real project photos | `assets/images/` | stock photos, labelled "illustrative" |
